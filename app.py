@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "AWS CI Pipeline Demo",
+        "message": "AWS CI Pipeline Demo - Version 2",
         "status": "running"
     })
 
